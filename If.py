@@ -167,3 +167,29 @@
 #     print(f"{year} is a leap year.")
 # else:
 #     print(f"{year} is not a leap year.")
+
+###Positive or Negative Number###
+#number = int(input('Enter a number: '))
+#if number > 0:
+#    print('The number is positive.')    
+#elif number < 0:
+#    print('The number is not positive.')
+#else:
+#    print('The number is zero.')
+
+###check ODD or Even Number###
+#number = int(input('Enter a number: '))
+#if number % 2 == 0:
+#    print('The number is even.')
+#else:
+#    print('The number is odd.')
+
+
+####temperature###
+# temperature = int(input('Enter the temperature: '))
+# if temperature > 30:
+#     print('It is a hot day.')   
+# elif temperature < 10:
+#     print('It is a cold day.')
+# else:
+#     print('It is neither hot nor cold day.')
