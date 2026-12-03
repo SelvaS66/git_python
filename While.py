@@ -107,3 +107,49 @@
 #     i += 1
 
 # print("Factorial =", factorial)
+
+# i=1
+# while i <=10:
+#     print(i)
+#     i += 1
+
+# i=10
+# while i >=1:
+#     print(i)
+#     i -= 1
+
+# i=1
+# while i <=20:
+#     if i %2 ==0:
+#         print(i)
+#     i +=1    
+
+# i=1
+# while i <= 20:
+#     if i % 2 != 0:
+#         print(i)
+#     i += 1
+
+
+# i=1
+# num=6
+# while i<=10:
+#     print(num, '*', i, '=', num*i)
+#     i +=1
+
+# i=1
+# total = 0
+# num = 10
+# while i <=num:
+#     total = total + i
+#     i += 1
+# print(total)
+
+# count = 0
+# num = int(input("Enter a Number: "))
+# while num > 0:
+#     count += 1
+#     num //= 10
+#     print(num)
+# print("Number of digits =", count)
+
